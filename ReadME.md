@@ -36,21 +36,33 @@ Protocol Buffers (schema-based) bersifat strongly-typed dan biner (compact), mem
 
 
 
-How to Run
+# Rust gRPC Tutorial
+
+This project implements a gRPC service using Rust with `tonic` and `prost`. It covers Unary, Server Streaming, and Bi-directional Streaming patterns.
+
+## How to Run
+
 To run this gRPC project, you need to open two separate terminals in your IDE:
-Terminal 1 (Start the Server):
+
+### 1. Terminal 1 (Start the Server)
 Run the gRPC server by executing the following command:
-code
-Bash
+
 cargo run --bin grpc-server
+
 The server will start and listen on port 50051.
-Terminal 2 (Start the Client):
+
+2. Terminal 2 (Start the Client)
+
 After the server is up and running, open a new terminal and run the client:
 code
 Bash
 cargo run --bin grpc-client
-Interacting with the Service:
+
+3. Interacting with the Service
+   
+
 The client will automatically trigger the Payment Service (Unary) and Transaction Service (Server Streaming).
 Once it reaches the Chat Service (Bi-directional Streaming), you can type your messages directly into the client terminal and press Enter. You will see the server responding to your messages in real-time.
-Shutting Down:
+
+6. Shutting Down
 To stop the server, go to Terminal 1 and press Ctrl + C.
